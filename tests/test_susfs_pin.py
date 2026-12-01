@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WF = ROOT / '.github/workflows/Build Kernel OnePlus.yml'
 PIN = '31eb14add587b0a089dfe1819f92cc94920e141e'
 OLD = 'ca7093a1a26f7911987110c34a1352d74cfb1d09'
-BAKA = '57b2db6076f439cfd489f14576444e8f0f2f0a25'
+BAKA = '44011d7bfb16c2a1fce585c4614128b8f10e780b'
 SUKI = '1cfa57340590971cba7521ed536da8ebbedc5f0a'
 
 
