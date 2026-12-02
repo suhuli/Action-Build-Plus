@@ -475,7 +475,7 @@ jobs:
           # 固定源码提交；maintenance.yml 检查上游，release 标签及其提交单独记录
           # TAG 仅记录最近的 release 标签，不再用它 checkout 默认内核或选择默认 APK。
           RESUKISU_TAG="v4.2.0-rc3"
-          RESUKISU_COMMIT="44011d7bfb16c2a1fce585c4614128b8f10e780b"  # BakaSU main 2026-12-01, native SUSFS ledger support; CI/device verification pending (previous verified: 57b2db60)
+          RESUKISU_COMMIT="44011d7bfb16c2a1fce585c4614128b8f10e780b"  # BakaSU main, native SUSFS ledger support; CI #46653306404 + device verified 2026-12-02 (previous verified: 57b2db60)
           RESUKISU_RELEASE_COMMIT="239e1e8871b8fcd51a6e5b3002e0ba522fdd99fb"  # v4.2.0-rc3 release APK 对应的旧提交，仅显式回退到此提交时使用
           SUKISU_BUILTIN_COMMIT="1cfa57340590971cba7521ed536da8ebbedc5f0a"  # SukiSU-Ultra builtin, UAPI 6; reviewed 2026-11-06, paired with modern SUSFS
 

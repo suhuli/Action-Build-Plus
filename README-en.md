@@ -21,7 +21,7 @@ The complete pre-redesign input layout, ordering, defaults and direct-selection 
 | Default ordinary SukiSU manager | [`645ef986`](https://github.com/SukiSU-Ultra/SukiSU-Ultra/commit/645ef9860b9b7f900bb5d1b27e224f2c311d39c0), UAPI 6; versionCode 41150; same main commit as release v4.3.0-r2, paired by exact-commit CI (CI filenames still contain r1) |
 | Build environment | Ubuntu 22.04, explicit apt dependencies and required-tool validation; make + ccache with official-script fallback |
 
-> **Note:** The default pair (BakaSU `44011d7b` + SUSFS `6205b1e5`) is pending CI and device acceptance. The previous device-verified pair is BakaSU `57b2db60` + SUSFS `784ac9e6` (2026-11-27); roll back with `KSU_META=//57b2db6076f439cfd489f14576444e8f0f2f0a25`. Other combinations and future dependency updates still need their own build and device testing. Back up the current `boot` partition and retain a tested recovery method.
+> **Note:** The default pair (BakaSU `44011d7b` + SUSFS `6205b1e5`) passed a full CI build ([#46653306404](https://github.com/suhuli/Action-Build-Plus/actions/runs/46653306404)) and was flashed and verified on device on 2026-12-02. The previous device-verified pair is BakaSU `57b2db60` + SUSFS `784ac9e6` (2026-11-27); roll back with `KSU_META=//57b2db6076f439cfd489f14576444e8f0f2f0a25`. Other combinations and future dependency updates still need their own build and device testing. Back up the current `boot` partition and retain a tested recovery method.
 
 ## Usage
 
