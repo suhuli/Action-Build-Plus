@@ -24,7 +24,7 @@
 | 构建环境 | 固定 Ubuntu 22.04，显式安装依赖并验证工具；make + ccache，失败时回退官方构建脚本 |
 
 > [!CAUTION]
-> 默认组合（BakaSU `963810b7` + SUSFS `cfa08c38`）待 CI 构建与实机验收。上一个实测通过的组合是 BakaSU `44011d7b` + SUSFS `6205b1e5`（2026-12-02），回退可用 `KSU_META=//44011d7bfb16c2a1fce585c4614128b8f10e780b` 配 `SUSFS_META=6205b1e5c24710b3b07505a2e6984dbba7dcf6a6`。其他组合或今后的依赖更新仍需单独编译和实机验收；刷入前备份当前 `boot`，异常时恢复已知可用的备份。
+> 默认组合（BakaSU `963810b7` + SUSFS `cfa08c38`）已通过完整 CI 构建（[#49718093966](https://github.com/suhuli/Action-Build-Plus/actions/runs/49718093966)），并于 2026-12-16 实机刷入验证。上一个实测通过的组合是 BakaSU `44011d7b` + SUSFS `6205b1e5`（2026-12-02），回退可用 `KSU_META=//44011d7bfb16c2a1fce585c4614128b8f10e780b` 配 `SUSFS_META=6205b1e5c24710b3b07505a2e6984dbba7dcf6a6`。其他组合或今后的依赖更新仍需单独编译和实机验收；刷入前备份当前 `boot`，异常时恢复已知可用的备份。
 
 ## 使用
 
