@@ -11,7 +11,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 WF = ROOT / '.github/workflows/Build Kernel OnePlus.yml'
-PIN = '44011d7bfb16c2a1fce585c4614128b8f10e780b'
+PIN = '963810b7a14406599ced98b8d64107921b01a951'
 OLD = '239e1e8871b8fcd51a6e5b3002e0ba522fdd99fb'
 SUKI = '1cfa57340590971cba7521ed536da8ebbedc5f0a'
 
