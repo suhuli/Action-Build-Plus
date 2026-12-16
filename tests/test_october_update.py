@@ -8,8 +8,8 @@ from test_susfs_auto import make_susfs, write, run_check
 from test_bakasu_pin import WF, bash
 
 ROOT = Path(__file__).resolve().parents[1]
-BAKA = '44011d7bfb16c2a1fce585c4614128b8f10e780b'
-SUSFS = '6205b1e5c24710b3b07505a2e6984dbba7dcf6a6'
+BAKA = '963810b7a14406599ced98b8d64107921b01a951'
+SUSFS = 'cfa08c385724de6a7c172a0e024b69ca3cd92953'
 SUKISU_FLOOR = '5436438b5cc77f146e04f71070da153dabe17a9d'
 LEGACY = '31eb14add587b0a089dfe1819f92cc94920e141e'
 CONTRACT = '''ifeq ($(shell grep -q "ksu_selinux_hide_running" $(srctree)/security/selinux/hooks.c; echo $$?),0)

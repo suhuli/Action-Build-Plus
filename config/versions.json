@@ -1,9 +1,9 @@
 {
- "reviewed_at": "2026-12-01",
+ "reviewed_at": "2026-12-16",
  "bakasu": {
   "repo": "Baka-SU/BakaSU",
   "branch": "main",
-  "commit": "44011d7bfb16c2a1fce585c4614128b8f10e780b"
+  "commit": "963810b7a14406599ced98b8d64107921b01a951"
  },
  "sukisu": {
   "repo": "SukiSU-Ultra/SukiSU-Ultra",
@@ -18,7 +18,7 @@
  "susfs": {
   "repo": "https://gitlab.com/simonpunk/susfs4ksu.git",
   "branch": "gki-android12-5.10",
-  "commit": "6205b1e5c24710b3b07505a2e6984dbba7dcf6a6",
+  "commit": "cfa08c385724de6a7c172a0e024b69ca3cd92953",
   "sukisu_floor": "5436438b5cc77f146e04f71070da153dabe17a9d"
  },
  "kpm": {
